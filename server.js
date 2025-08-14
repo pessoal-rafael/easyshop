@@ -3,7 +3,7 @@ const path = require('path');
 
 const app = express();
 
-// Servir arquivos estáticos dentro de /src/public
+// Servir arquivos estáticos da pasta public
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Rota principal
